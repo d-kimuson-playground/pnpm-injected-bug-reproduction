@@ -1,0 +1,10 @@
+{
+  "name": "@my-app/web",
+  "version": "0.0.0",
+  "type": "module",
+  "dependencies": {
+    "@my-app/ui": "workspace:*",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  }
+}
