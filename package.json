@@ -4,5 +4,5 @@
   "private": true,
   "type": "module",
   "license": "UNLICENSED",
-  "packageManager": "pnpm@10.11.0"
+  "packageManager": "pnpm@10.14.0"
 }

@@ -1,6 +1,9 @@
+dedupeInjectedDeps: false # これがないと injected していても本当に必要な場合を除いて symlink になってしまう
+sharedWorkspaceLockfile: false
 packages:
   - apps/**
   - packages/**
 catalog:
   react: ^19.1.1
   react-dom: ^19.1.1
+  typescript: ^5.9.2

@@ -2,8 +2,21 @@
   "name": "@my-app/ui",
   "version": "0.0.0",
   "type": "module",
+  "sideEffects": false,
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "postinstall": "echo 'postinstall'"
+  },
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  },
   "peerDependencies": {
-    "react": "catalog:",
-    "react-dom": "catalog:"
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
   }
 }
